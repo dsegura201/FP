@@ -12,7 +12,3 @@ Hace falta un compilador de C++ (por ejemplo `g++`):
 g++ -o programa I_Haversine.cpp
 ./programa
 ```
-
-## Autor
-
-David Segura Sánchez · Doble Grado en Informática y Matemáticas · UGR
