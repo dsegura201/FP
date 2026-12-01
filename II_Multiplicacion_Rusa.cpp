@@ -6,21 +6,6 @@ using namespace std;
 
 int main() {
 	
-	
-	
-	// RECORDAR LAS RECOMENDACIONES DEL CORTIJO QUE ESTAN EN EL WORD + 
-	// EN EL TXT-> HAY INDICACIONES (METERLAS AL WORD) 
-	// Y HAY EJS RESULETOS TAMBIEN (UTILES ESTUDIAR)
-	
-	
-	// antes se seguir con el resto de programas (el jueves seguire)
-	// ver videos + tema2 entero y hacer los apuntes!!!!!!
-	
-	
-	
-	
-	
-	
     // Constantes de control
     const int FACTOR_MULTIPLICANDO = 2; // Se usa para dividir
 
@@ -73,7 +58,7 @@ int main() {
             cout << "<-- se suma";
         }
 
-        // Dividir y duplicar según sus factores
+        // Dividir y duplicar segÃºn sus factores
         multiplicando_copia /= FACTOR_MULTIPLICANDO;
         multiplicador_copia += multiplicador_copia; // duplicar sin usar '*'
         iteracion++;
